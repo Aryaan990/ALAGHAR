@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Aghar's Tailoring Mart</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Al Aghar's Tailoring Mart</h1>
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('home') }}" class="active">Home</a></li>
+                <li><a href="{{ url_for('about') }}">About</a></li>
+                <li><a href="{{ url_for('gallery') }}">Gallery</a></li>
+                <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <section class="hero">
+    <div class="hero-overlay">
+        <h2 class="welcome-text">Welcome to AlAghar’s Tailoring Mart</h2>
+        <p class="sub-text">Elegance Stitched to Perfection</p>
+    </div>
+</section>
+
+
+
+
+</body>
+</html>

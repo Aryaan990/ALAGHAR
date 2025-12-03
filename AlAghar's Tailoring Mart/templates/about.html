@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Al Aghar's Tailoring Mart</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Al Aghar's Tailoring Mart</h1>
+        <nav>
+            <ul>
+                <li><a href="{{ url_for('home') }}">Home</a></li>
+                <li><a href="{{ url_for('about') }}" class="active">About</a></li>
+                <li><a href="{{ url_for('gallery') }}">Gallery</a></li>
+                <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-section">
+        <h2>About Us</h2>
+        <p>Founded with a passion for perfection, <strong>Al Aghar's Tailoring Mart</strong> combines timeless tailoring artistry with modern design aesthetics. 
+        Our team of expert tailors ensures each stitch defines elegance and confidence.</p>
+        <p>We specialize in bespoke suits, cultural wear, and modern fashion pieces — handcrafted with precision, care, and sophistication.</p>
+    </section>
+</body>
+</html>
